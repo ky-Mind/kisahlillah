@@ -21,19 +21,9 @@
 
 ## Sekilas
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/img/demo.gif" width="240" alt="Demo menggulir beranda Kisah Lillah"><br><sub>Beranda</sub></td>
-    <td align="center"><img src="docs/img/absensi.png" width="240" alt="Absensi ibadah"><br><sub>Absensi ibadah</sub></td>
-    <td align="center"><img src="docs/img/shalat.png" width="240" alt="Jadwal shalat dan kiblat"><br><sub>Jadwal shalat & kiblat</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/img/kalender.png" width="240" alt="Kalender Hijriah"><br><sub>Kalender Hijriah</sub></td>
-    <td align="center"><img src="docs/img/koleksi.png" width="240" alt="Koleksi bacaan"><br><sub>Ruang ibadah</sub></td>
-    <td align="center"><img src="docs/img/dzikir.png" width="240" alt="Dzikir pagi dan petang"><br><sub>Dzikir pagi & petang</sub></td>
-  </tr>
-</table>
-
+<p align="center">
+  <img src="docs/img/demo.gif" width="260" alt="Demo: menggulir beranda Kisah Lillah">
+</p>
 ## Fitur utama
 
 **Jurnal ibadah**
