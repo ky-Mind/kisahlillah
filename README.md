@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Bisa%20offline-3f6b5a" alt="Bisa offline">
   <img src="https://img.shields.io/badge/Gratis-2c4f42" alt="Gratis">
   <img src="https://img.shields.io/github/downloads/ky-Mind/kisahlillah/total?label=unduhan&color=5a8a76" alt="Jumlah unduhan">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **Kisah Lillah** adalah jurnal ibadah harian: centang ibadah yang sudah dikerjakan, lihat rekap dan istiqamahmu, lalu buka jadwal shalat, kalender Hijriah, Al-Qur'an, hadits, doa, dan dzikir dari satu aplikasi. Sebagian besar isi tetap bisa dibaca tanpa internet setelah dibuka sekali.
@@ -73,3 +74,7 @@ Repo ini dulu bernama **Agenda-Hijriah**. Aplikasi versi lama (5.4.2 ke bawah) m
 ---
 
 <p align="center"><sub>Dibuat oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
